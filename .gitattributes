@@ -1,0 +1,3 @@
+# Normalize to LF in the repo so the plugin is byte-identical on
+# Windows, macOS and Linux (Audacity reads .ny on all three).
+* text=auto eol=lf

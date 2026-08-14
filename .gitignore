@@ -1,0 +1,32 @@
+# Audio work files — keep source clips and renders out of the repo
+*.wav
+*.mp3
+*.flac
+*.aiff
+*.aif
+*.ogg
+*.aup3
+*.aup3-*
+macro-output/
+
+# Archives / packaged releases
+*.7z
+*.zip
+*.tar.gz
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.bak
+*.swp
+
+# Agent / assistant local state
+.claude/
+.agents/
+.codex/
+CLAUDE.md
+AGENTS.md
